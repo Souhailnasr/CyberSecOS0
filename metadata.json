@@ -1,0 +1,6 @@
+{
+  "name": "CyberSecOS",
+  "description": "AI-powered cybersecurity operations platform for authorized asset assessment, vulnerability management, safe non-destructive validation, and security reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
